@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Chethan
 
-<!--
-**chethuhari/chethuhari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend-focused Developer  
+🚀 Open Source Contributor (Accord Project)  
+🌱 Currently learning: Node.js, Express, APIs  
+🎯 Goal: Become a strong Full-Stack Engineer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- JavaScript
+- Node.js
+- Express
+- Git & GitHub
+- Cucumber Testing
+
+---
+
+## 🔥 Current Focus
+- Contributing to open source
+- Strengthening backend fundamentals
+- Preparing for GSoC 2026
+
+---
+
+ ## 🌍 Connect with me
+📧 chethan200312@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/chethan-gowda-n/
+
